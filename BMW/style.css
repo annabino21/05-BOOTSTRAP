@@ -1,0 +1,32 @@
+.hero-container {
+    position: relative; 
+    height: 400px;
+    width: 100%;
+}
+
+.banner-img {
+    position: absolute; 
+    top: 0;
+    left: 0;
+    
+    
+    z-index:-1; 
+    background-size: cover; 
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+nav ul li{
+    list-style-type:none;
+   
+}
+
+li{
+    display:inline-block;
+    float:right;
+}
+
+#fyb h1{
+    font-style:BMW helvetica,sans-serif;
+    color:black;
+}
